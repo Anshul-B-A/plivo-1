@@ -1,0 +1,29 @@
+<Response>
+  <GetInput action="https://yourdomain.com/ivr_action" method="POST" inputType="dtmf" digitTimeout="5" numDigits="1">
+    <Speak>Welcome to InspireWorks! Press 1 for English. Press 2 for Spanish.</Speak>
+  </GetInput>
+  <Speak>We didn’t receive any input. Goodbye!</Speak>
+</Response>
+
+
+
+<Response>
+  <GetInput action="https://yourdomain.com/ivr_action?lang=en" method="POST" inputType="dtmf" digitTimeout="5" numDigits="1">
+    <Speak>Press 1 to hear a message. Press 2 to talk to an associate.</Speak>
+  </GetInput>
+</Response>
+
+
+
+
+<Response>
+  <Play>https://s3.amazonaws.com/plivocloud/Trumpet.mp3</Play>
+</Response>
+
+
+
+<Response>
+  <Dial>
+    <Number>+919606502929</Number>
+  </Dial>
+</Response>
